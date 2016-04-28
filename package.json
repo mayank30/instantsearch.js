@@ -5,9 +5,9 @@
   "main": "dist-es5-module/index.js",
   "author": "Algolia <support@algolia.com>",
   "scripts": {
-    "build": "./scripts/build.sh",
-    "dev": "./scripts/dev.sh",
-    "dev:docs": "./scripts/dev-docs.sh",
+    "build": "node init && ./scripts/build.sh",
+    "dev": "node init && ./scripts/dev.sh",
+    "dev:docs": "node init && ./scripts/dev-docs.sh",
     "doctoc": "doctoc --maxlevel 3 README.md CONTRIBUTING.md",
     "lint": "npm run lint:js && npm run lint:css",
     "lint:js": "./scripts/lint-js",
