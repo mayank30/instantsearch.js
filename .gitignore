@@ -4,3 +4,4 @@ dist/
 dist-es5-module/
 npm-debug.log
 .DS_Store
+config.bat
